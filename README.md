@@ -13,3 +13,6 @@ Channel Name: Nic Olas
 Channel Link: https://www.youtube.com/@nic-olas-me
 ---
 ```
+
+# Thanks
+- https://gist.github.com/jesterjunk/0344f1a7c1f67f52ffc716b17ee7f240

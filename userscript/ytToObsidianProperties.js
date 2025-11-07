@@ -1,10 +1,14 @@
 // ==UserScript==
 // @name         YouTube to Obsidian Properties Copy
-// @namespace    http://tampermonkey.net/
+// @namespace    https://github.com/SatanAsmodeus/YT-to-ObsidianPropeties/tree/main/userscript
 // @version      0.1.1
 // @description  Copies YouTube video details in property format for Obsidian
+// @author       SatanAsmodeus
 // @match        https://www.youtube.com/watch*
 // @grant        GM_setClipboard
+// @source       https://github.com/SatanAsmodeus/YT-to-ObsidianPropeties
+// @downloadURL  https://raw.githubusercontent.com/SatanAsmodeus/YT-to-ObsidianPropeties/refs/heads/main/userscript/ytToObsidianProperties.js
+// @updateURL    https://raw.githubusercontent.com/SatanAsmodeus/YT-to-ObsidianPropeties/refs/heads/main/userscript/ytToObsidianProperties.js
 // ==/UserScript==
 
 (function() {
